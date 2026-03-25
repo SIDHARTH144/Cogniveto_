@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Cognivento</string>
+    <string name="rule_title">Reels/Shorts Monitoring</string>
+    <string name="rule_desc">Continuous scrolling limit before intervention</string>
+    <string name="monitored_apps_label">Active Monitoring: Instagram, YouTube, TikTok</string>
+    <string name="accessibility_service_description">Monitors scrolling behavior to help manage app usage.</string>
+</resources>
